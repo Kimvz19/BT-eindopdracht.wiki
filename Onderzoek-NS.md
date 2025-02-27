@@ -18,3 +18,5 @@ https://design.ns.nl/4a05a30ad/p/637cb6-design-principles
 https://design.ns.nl/4a05a30ad/p/11f874-checklists
 
 https://design.ns.nl/4a05a30ad/p/5235ba-assets
+
+https://www.ns.nl/platform/components/notification-bar.html
