@@ -1,6 +1,5 @@
-## De checklist
+## De richtlijnen
 
-De richtlijnen
 <img width="679" alt="Scherm­afbeelding 2025-02-28 om 10 19 23" src="https://github.com/user-attachments/assets/eb9c6b0c-9923-4a5a-b03f-e6e0da55ad7d" />
 
 Primaire kleuren 
@@ -20,3 +19,8 @@ Secundaire kleuren
 * Magenta : rgb R255 G0 B109, hex FF006D
 
 <img width="815" alt="Scherm­afbeelding 2025-02-28 om 10 25 38" src="https://github.com/user-attachments/assets/b6908f5d-5fe7-4173-92f4-36e16e06290f" />
+
+Font NS 
+<img width="628" alt="Scherm­afbeelding 2025-02-28 om 10 35 34" src="https://github.com/user-attachments/assets/83fc3de8-9405-4369-9524-479b12c3d820" />
+<img width="572" alt="Scherm­afbeelding 2025-02-28 om 10 35 44" src="https://github.com/user-attachments/assets/c304aeac-f0a3-4081-8ee0-af6606209995" />
+
