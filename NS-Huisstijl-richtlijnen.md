@@ -12,11 +12,11 @@ Primaire kleuren
 <img width="585" alt="Scherm­afbeelding 2025-02-28 om 10 25 15" src="https://github.com/user-attachments/assets/33398419-d327-4c24-848a-1b44c2389ddd" />
 
 Secundaire kleuren 
-* licht blauw : rgb R0 G198 B144, hex 0079D3
-* licht blauw : rgb R255 G0 B69, hex 0079D3
-* licht blauw : rgb R255 G130  B0, hex 0079D3
-* licht blauw : rgb R213 G0 B240, hex 0079D3
-* licht blauw : rgb R109 G110 B112, hex 0079D3
-* licht blauw : rgb R255 G0 B109, hex 0079D3
+* Groen : rgb R0 G198 B144, hex 00C690
+* Rood : rgb R255 G0 B69, hex FF0045
+* Oranje : rgb R255 G130  B0, hex FF8200
+* Paars : rgb R213 G0 B240, hex D500F0
+* Grijs : rgb R109 G110 B112, hex 6D6E70
+* Magenta : rgb R255 G0 B109, hex FF006D
 
 <img width="815" alt="Scherm­afbeelding 2025-02-28 om 10 25 38" src="https://github.com/user-attachments/assets/b6908f5d-5fe7-4173-92f4-36e16e06290f" />
