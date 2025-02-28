@@ -20,3 +20,12 @@ https://design.ns.nl/4a05a30ad/p/11f874-checklists
 https://design.ns.nl/4a05a30ad/p/5235ba-assets
 
 https://www.ns.nl/platform/components/notification-bar.html
+
+https://www.ns.nl/platform/resources.html
+
+https://www.ns.nl/platform/fundamentals/index.html
+
+https://www.ns.nl/platform/process/guiding-principles.html
+
+https://design.ns.nl/4a05a30ad/p/245260-layout-for-web
+
