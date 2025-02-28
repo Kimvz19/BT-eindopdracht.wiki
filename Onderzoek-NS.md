@@ -29,3 +29,5 @@ https://www.ns.nl/platform/process/guiding-principles.html
 
 https://design.ns.nl/4a05a30ad/p/245260-layout-for-web
 
+https://www.ns.nl/platform/components/notification-bar.html
+
