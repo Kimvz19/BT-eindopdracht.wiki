@@ -1,0 +1,2 @@
+## Feedback 7 maart
+Goed begin gemaakt aan de website. Wel belangrijk om te beginnen met stijlen, dit kan namelijk invloed hebben op je formulier. Je kunt dingen anders willen schrijven of laten weergeven dus dit moet ik zeker meer gaan toevoegen aan mijn website
