@@ -26,4 +26,5 @@ Patterns voor de voornaam, tussenvoegsel en achternaam : https://chatgpt.com/sha
 
 ---
 Validation van de input
+<br>
 <img width="386" alt="Scherm­afbeelding 2025-03-12 om 12 11 18" src="https://github.com/user-attachments/assets/019cf1d2-febd-4f5b-981d-2463416b4391" />
