@@ -13,3 +13,6 @@ Voor het opzetten van de form, ben ik eerst de Html gaan schrijven van de form z
 voor inputs met namen : 
 * minlength 
 * maxlength
+
+
+maxlength voor voorletters : https://www.google.com/search?q=hoeveel+voorletters+kan+je+naam+hebben&rlz=1C5CHFA_enNL1019NL1020&oq=hoeveel+voorletters+kan+je+naam+hebben&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCDY3MDNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
