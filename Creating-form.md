@@ -16,3 +16,7 @@ voor inputs met namen :
 
 
 maxlength voor voorletters : https://www.google.com/search?q=hoeveel+voorletters+kan+je+naam+hebben&rlz=1C5CHFA_enNL1019NL1020&oq=hoeveel+voorletters+kan+je+naam+hebben&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCDY3MDNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+
+max length tussenvoegsels : https://www.vernoeming.nl/alle-333-voorvoegsels-tussenvoegsels-in-nederlandse-achternamen/#:~:text=Volgens%20een%20lijst%20van%20het,achternamen%20333%20verschillende%20tussenvoegsels%20voor.
+<br>
+De langste is de van der, 11 letters inclusief spaties.
