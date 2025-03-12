@@ -1,6 +1,9 @@
 ## Opzetten van de basis form
 
 <img width="400" alt="Scherm­afbeelding 2025-03-12 om 10 47 46" src="https://github.com/user-attachments/assets/bc08b219-3c09-43ef-a16b-da361cc3afde" />
-<img width="300" alt="Scherm­afbeelding 2025-03-12 om 10 48 21" src="https://github.com/user-attachments/assets/7a1ed673-301b-42ab-8b5f-07b8ca65612c" />
+<img width="500" alt="Scherm­afbeelding 2025-03-12 om 10 48 21" src="https://github.com/user-attachments/assets/7a1ed673-301b-42ab-8b5f-07b8ca65612c" />
+
+Voor het opzetten van de form, ben ik eerst de Html gaan schrijven van de form zonder NS styling. 
+7 maart kreeg ik feedback van Vasilis dat de styling invloed kan hebben op de werking van je form. Hierdoor ben ik NS styling gaan toevoegen & de werkingen van de Form gaan toepassen om te kijken of er iets verandert.
 
 
