@@ -16,7 +16,6 @@ Op 13 maart ben ik samen met Chris Donker & Quinten gaan kijken naar de code en 
 
 
 Local storage code van Chris Donker
-
 //opslaan form
 // Function to save form data to localStorage
 //Bron voor local storage : Chris Donker
