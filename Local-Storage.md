@@ -11,7 +11,10 @@ Jammer genoeg werkte de code niet, ben het aan chat.gpt gaan vragen en hulp gevr
 Op 13 maart ben ik samen met Chris Donker & Quinten gaan kijken naar de code en uiteindelijk is het gelukt om de localstorage werkende te maken. Ik had per ongeluk mijn code 2 keer gekopieërd in het form waardoor het crashte. 
 
 <img width="600" alt="Scherm­afbeelding 2025-03-13 om 10 04 53" src="https://github.com/user-attachments/assets/f6158d61-7618-4c5a-9a43-2e816d84470a" />
----
+
+***
+
+
 Local storage code van Chris Donker
 
 //opslaan form
