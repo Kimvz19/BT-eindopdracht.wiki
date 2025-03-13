@@ -16,4 +16,5 @@ Op 13 maart ben ik samen met Chris Donker & Quinten gaan kijken naar de code en 
 
 
 Local storage code van Chris Donker
+<br>
 <img width="348" alt="Scherm­afbeelding 2025-03-13 om 10 18 22" src="https://github.com/user-attachments/assets/d2505870-f69d-42a0-acee-87da6e8088b6" />
