@@ -6,3 +6,11 @@ Het kleinste scherm is 280px, dit is een kleiner formaat dan normaal. Het form m
 
 ## Feedback 7 maart
 Goed begin gemaakt aan de website. Wel belangrijk om te beginnen met stijlen, dit kan namelijk invloed hebben op je formulier. Je kunt dingen anders willen schrijven of laten weergeven dus dit moet ik zeker meer gaan toevoegen aan mijn website
+
+
+## Feedback 12 maart
+Het gesprekje heb ik gevoerd met jeremy Keith. Tijdens dit gesprek heb ik vragen gesteld over local storage. Jeremy heeft paar bronnen gegeven en advies gegeven over hoe een local storage werkt. 
+- https://gist.github.com/rosemulazada/29379f3e0586491f235e0eb39d108aa5
+- https://wesbos.com/javascript
+- https://adactio.com/links/archive
+- https://mxb.dev/blog/offline-forms/
