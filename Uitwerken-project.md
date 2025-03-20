@@ -175,6 +175,10 @@ De langste is de van der, 11 letters inclusief spaties.
 
 
 Patterns voor de voornaam, tussenvoegsel en achternaam : https://chatgpt.com/share/67d166fd-12f8-8000-a3ee-b7d72ba46dab
+
+<img width="859" alt="Scherm­afbeelding 2025-03-20 om 20 42 17" src="https://github.com/user-attachments/assets/b5efb007-4a37-412f-a711-e7608047078d" />
+
+
 </details>
 
 ***
