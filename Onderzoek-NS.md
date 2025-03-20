@@ -1,5 +1,7 @@
 ## Onderzoek naar NS Huisstijl
 
+Ik ben veel onderzoek gaan doen naar de huisstijl van de NS. Natuurlijk ben ik bekend met NS, maar NS heeft wel een strikt 
+
 DESIGN PRINCIPLES
 
 - quality, consistent , big & bold,
