@@ -2,6 +2,17 @@
 
 <details>
 <summary>melding schoolproject</summary>
+
+Mijn doel voor de melding was dat het opviel en dat het aansloot bij de styling van NS.
+Ik heb de kleur van meldingen en icon gekozen die zijn uitgekozen door de NS. De melding blijft in het midden 
+* https://www.ns.nl/platform/fundamentals/icons.html
+
+<img width="900" alt="Scherm­afbeelding 2025-03-20 om 19 31 06" src="https://github.com/user-attachments/assets/002a27bf-6dde-4942-bf97-634e3212a462" />
+
+<img width="571" alt="Scherm­afbeelding 2025-03-20 om 19 34 28" src="https://github.com/user-attachments/assets/319b4d78-a3c4-4a99-be44-ed0f693c3207" />
+
+***
+
 </details>
 
 ### home page 
