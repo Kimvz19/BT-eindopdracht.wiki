@@ -67,6 +67,15 @@ Ik merkte tijdens het stylen dat ik het lastig vond dat de tekst niet mee schaal
 
 ***
 
+Ik heb nog nooit gewerkt met forms. Ik had geen begin kennis over input type="..." enzv, dus ik was verbaasd over de kracht van html en hoeveel je eigenlijk kunt met alleen html en css. Ik ben veel workshops gaan volgen om meer kennis te verzamelen voor mijn project. 
+<br>
+<br>
+De workshops die ik heb gevolgd:
+* forms basics
+* html & css validatie 
+* invoker commands
+* validation API 
+
 <img width="300" alt="Scherm­afbeelding 2025-03-12 om 10 47 46" src="https://github.com/user-attachments/assets/bc08b219-3c09-43ef-a16b-da361cc3afde" />
 
 </details>
