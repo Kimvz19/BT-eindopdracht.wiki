@@ -1,4 +1,4 @@
-## form
+## Form
 Dit is de form page waar de gebruiker zijn/haar gegevens in kan vullen. Het formulier bestaat uit verschillende onderdelen. Ik heb de gegevens van de overledene uitgewerkt. 
 
 
