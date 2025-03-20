@@ -46,7 +46,17 @@ Voor de styling heb ik het opgedeeld in delen:
 </details>
 
 <details>
-<summary>Experimenten</summary>
+<summary>Experimenten & nieuwe bevindingen</summary>
+
+***
+
+Ik merkte tijdens het stylen dat ik het lastig vond dat de tekst niet mee schaalde dus heb ik gebruik gemaakt van calc clamp voor main zodat deze meeschaalt als de width & height veranderd. Ook heb ik gebruikt van @support not als :has() niet werkt! Dit heb ik nog nooit gebruikt, maar leuk om iets nieuws toe te voegen.
+
+<img width="735" alt="Scherm­afbeelding 2025-03-20 om 19 47 54" src="https://github.com/user-attachments/assets/c6b15b36-b1ca-4782-9bfa-4fbd151d27f3" />
+<img width="431" alt="Scherm­afbeelding 2025-03-20 om 19 48 58" src="https://github.com/user-attachments/assets/02fa7021-4046-464a-b654-d3d2ef2f611a" />
+
+
+
 </details>
 
 ***
