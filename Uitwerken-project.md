@@ -1,4 +1,56 @@
-## Opzetten van de basis form
+## Proces van mijn project
+
+<details>
+<summary>melding schoolproject</summary>
+</details>
+
+### home page 
+<details>
+<summary>basis</summary>
+</details>
+
+<details>
+<summary>styling</summary>
+</details>
+
+<details>
+<summary>Experimenten</summary>
+</details>
+
+***
+
+### form page
+<details>
+<summary>basis</summary>
+</details>
+
+<details>
+<summary>stylen</summary>
+</details>
+
+<details>
+<summary>display:none & block</summary>
+</details>
+
+<details>
+<summary>validaties</summary>
+</details>
+
+<details>
+<summary>invoker commands</summary>
+</details>
+
+<details>
+<summary>data opslaan</summary>
+</details>
+
+***
+
+
+
+
+
+
 
 <img width="300" alt="Scherm­afbeelding 2025-03-12 om 10 47 46" src="https://github.com/user-attachments/assets/bc08b219-3c09-43ef-a16b-da361cc3afde" />
 <img width="300" alt="Scherm­afbeelding 2025-03-12 om 10 48 21" src="https://github.com/user-attachments/assets/7a1ed673-301b-42ab-8b5f-07b8ca65612c" />
