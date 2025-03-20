@@ -16,5 +16,10 @@ Op 13 maart ben ik samen met Chris Donker & Quinten gaan kijken naar de code en 
 
 
 Local storage code van Chris Donker
+Ik ben de code van local storage gaan analyseren en heb zelf comments erbij geschreven die de code uitlegt. Ik begrijp de code, ik weet dat je voor local storage meer nodig hebt dan alleen de local storage, maar ook FormData & JSONstring. Dit heeft Jeremy Keith uitleg over gegeven en ik heb samen met Chris ook naar de code gekeken. 
+<br> 
+<img width="621" alt="Scherm­afbeelding 2025-03-20 om 19 18 25" src="https://github.com/user-attachments/assets/4d4adb92-ce5f-40f0-8118-95eea9debeb9" />
+
 <br>
 <img width="348" alt="Scherm­afbeelding 2025-03-13 om 10 18 22" src="https://github.com/user-attachments/assets/d2505870-f69d-42a0-acee-87da6e8088b6" />
+
