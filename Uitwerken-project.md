@@ -90,19 +90,6 @@ Ik ben eerst de globale opzet gaan maken van de form. Ik wilde niet voor de inpu
 <details>
 <summary>stylen</summary>
 
-voor inputs met namen : 
-* minlength 
-* maxlength
-
-
-maxlength voor voorletters : https://www.google.com/search?q=hoeveel+voorletters+kan+je+naam+hebben&rlz=1C5CHFA_enNL1019NL1020&oq=hoeveel+voorletters+kan+je+naam+hebben&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCDY3MDNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
-
-max length tussenvoegsels : https://www.vernoeming.nl/alle-333-voorvoegsels-tussenvoegsels-in-nederlandse-achternamen/#:~:text=Volgens%20een%20lijst%20van%20het,achternamen%20333%20verschillende%20tussenvoegsels%20voor.
-<br>
-De langste is de van der, 11 letters inclusief spaties.
-
-
-Patterns voor de voornaam, tussenvoegsel en achternaam : https://chatgpt.com/share/67d166fd-12f8-8000-a3ee-b7d72ba46dab
 </details>
 
 <details>
@@ -119,6 +106,23 @@ Patterns voor de voornaam, tussenvoegsel en achternaam : https://chatgpt.com/sha
 
 <details>
 <summary>data opslaan</summary>
+</details>
+
+<details>
+<summary> input type extra's </summary>
+voor inputs met namen : 
+* minlength 
+* maxlength
+
+
+maxlength voor voorletters : https://www.google.com/search?q=hoeveel+voorletters+kan+je+naam+hebben&rlz=1C5CHFA_enNL1019NL1020&oq=hoeveel+voorletters+kan+je+naam+hebben&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCDY3MDNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+
+max length tussenvoegsels : https://www.vernoeming.nl/alle-333-voorvoegsels-tussenvoegsels-in-nederlandse-achternamen/#:~:text=Volgens%20een%20lijst%20van%20het,achternamen%20333%20verschillende%20tussenvoegsels%20voor.
+<br>
+De langste is de van der, 11 letters inclusief spaties.
+
+
+Patterns voor de voornaam, tussenvoegsel en achternaam : https://chatgpt.com/share/67d166fd-12f8-8000-a3ee-b7d72ba46dab
 </details>
 
 ***
