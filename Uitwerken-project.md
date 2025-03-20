@@ -106,6 +106,8 @@ De styling heb ik na de basis opzet gaan opmaken. Ik vond dit super leuk om te d
 ***
 Ik heb in het form alle fieldsets geschreven. In css zet ik ze uit. In js koppel ik ze aan de radio buttons, dat ze zichtbaar worden. Ik vond dit de makkelijkste manier om het overzichtelijk te houden voor mij als de gebruiker. Als de js niet werkt, kunnen de gebruikers zien waar ze verder moeten en wat ze moeten invullen. 
 
+<img width="807" alt="Scherm­afbeelding 2025-03-20 om 20 34 37" src="https://github.com/user-attachments/assets/ce0554cb-3fd9-4c2b-8f58-ff48e1fe291b" />
+
 <img width="689" alt="Scherm­afbeelding 2025-03-20 om 20 32 59" src="https://github.com/user-attachments/assets/c714f1c8-0eb5-4536-88c9-44e3f855ae43" />
 
 <img width="1088" alt="Scherm­afbeelding 2025-03-20 om 20 32 36" src="https://github.com/user-attachments/assets/a7062f75-cd22-4300-9850-6a20d5d3a635" />
@@ -114,6 +116,19 @@ Ik heb in het form alle fieldsets geschreven. In css zet ik ze uit. In js koppel
 
 <details>
 <summary>validaties</summary>
+
+***
+De validatie vond ik het leukste van het hele project. Ik had van het begin al een idee van hoe ik het wilde weergeven. Ik heb 3 states gemaakt, met pennetje dat aangeeft dat je nog niks hebt gedaan in de input, vinkje als het is goedgekeurd en kruisje als het niet goed is. 
+
+<img width="615" alt="Scherm­afbeelding 2025-03-20 om 20 36 32" src="https://github.com/user-attachments/assets/e31c926e-d697-4d49-b274-c36dcb3dbcf2" />
+
+<img width="613" alt="Scherm­afbeelding 2025-03-20 om 20 36 45" src="https://github.com/user-attachments/assets/ee2e1a6a-1427-47d1-8fc6-1e60a5a46ed3" />
+
+<img width="614" alt="Scherm­afbeelding 2025-03-20 om 20 37 04" src="https://github.com/user-attachments/assets/a34bee6a-2c17-4b46-9336-e9654cdf34c3" />
+
+
+<img width="552" alt="Scherm­afbeelding 2025-03-20 om 20 35 01" src="https://github.com/user-attachments/assets/6c903b14-eb8c-423f-a1df-6501ae51ec7f" />
+
 </details>
 
 <details>
