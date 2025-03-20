@@ -90,6 +90,14 @@ Ik ben eerst de globale opzet gaan maken van de form. Ik wilde niet voor de inpu
 <details>
 <summary>stylen</summary>
 
+***
+De styling heb ik na de basis opzet gaan opmaken. Ik vond dit super leuk om te doen. Ik ben ook zeker tevreden over het uiterlijk van de form. 
+
+<img width="478" alt="Scherm­afbeelding 2025-03-20 om 20 30 40" src="https://github.com/user-attachments/assets/f7241406-8e89-4888-acf4-9f4faae4e268" />
+
+<img width="751" alt="Scherm­afbeelding 2025-03-20 om 20 32 00" src="https://github.com/user-attachments/assets/bcb70bfa-caa6-4054-a630-8d3644e0155c" />
+
+
 </details>
 
 <details>
