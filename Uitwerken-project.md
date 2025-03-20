@@ -30,6 +30,19 @@ De opzet van de home page is heel algemeen. Ik heb de banner in een article gesc
 
 <details>
 <summary>styling</summary>
+
+***
+Voor de styling heb ik het opgedeeld in delen:
+* De algemene styling van de home page 
+* article styling 
+* @support als :has() niet werkt 
+* media queries 
+
+
+<img width="499" alt="Scherm­afbeelding 2025-03-20 om 19 44 07" src="https://github.com/user-attachments/assets/3e18b275-a71b-468f-8f71-485dbe21041f" />
+
+<img width="435" alt="Scherm­afbeelding 2025-03-20 om 19 44 40" src="https://github.com/user-attachments/assets/170414d0-aeb8-4b25-8054-b99b187f8964" />
+
 </details>
 
 <details>
