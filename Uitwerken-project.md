@@ -133,6 +133,17 @@ De validatie vond ik het leukste van het hele project. Ik had van het begin al e
 
 <details>
 <summary>invoker commands</summary>
+
+***
+Krijn had hier een workshop over gegeven. Ik heb het daarna toegevoegd aan mijn project! 1 voor de bsn nummer info geven & voor de submit button > 
+<img width="886" alt="Scherm­afbeelding 2025-03-20 om 20 38 35" src="https://github.com/user-attachments/assets/60c09a67-d7a3-4951-a656-490521617ea0" />
+
+<img width="948" alt="Scherm­afbeelding 2025-03-20 om 20 39 29" src="https://github.com/user-attachments/assets/dfe9da73-afea-47de-837a-bba6d741bfe6" />
+
+<img width="530" alt="Scherm­afbeelding 2025-03-20 om 20 39 52" src="https://github.com/user-attachments/assets/969dd215-7170-4bde-bf2c-dab451d740eb" />
+
+<img width="766" alt="Scherm­afbeelding 2025-03-20 om 20 38 49" src="https://github.com/user-attachments/assets/5a866faf-9063-46de-8dbf-4826a62d6819" />
+
 </details>
 
 <details>
