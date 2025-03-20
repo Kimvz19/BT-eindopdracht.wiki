@@ -110,7 +110,11 @@ Ik ben eerst de globale opzet gaan maken van de form. Ik wilde niet voor de inpu
 
 <details>
 <summary> input type extra's </summary>
+
+***
+
 voor inputs met namen : 
+<br>
 * minlength 
 * maxlength
 
