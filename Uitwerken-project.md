@@ -76,7 +76,14 @@ De workshops die ik heb gevolgd:
 * invoker commands
 * validation API 
 
+<br>
+Ik ben eerst de globale opzet gaan maken van de form. Ik wilde niet voor de input al patterns, max-length enzv toevoegen. Dit heb ik later gedaan, want ik wilde de basis van basis goed hebben met geen fouten in mijn html.
+
 <img width="300" alt="Scherm­afbeelding 2025-03-12 om 10 47 46" src="https://github.com/user-attachments/assets/bc08b219-3c09-43ef-a16b-da361cc3afde" />
+
+<img width="553" alt="Scherm­afbeelding 2025-03-20 om 19 59 52" src="https://github.com/user-attachments/assets/fc8869c2-697c-4b1f-833c-97bb89d24728" />
+
+<img width="1023" alt="Scherm­afbeelding 2025-03-20 om 19 59 21" src="https://github.com/user-attachments/assets/99c377c5-36c8-4bf1-959a-4df40093269d" />
 
 </details>
 
