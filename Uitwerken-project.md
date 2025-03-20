@@ -18,6 +18,14 @@ Ik heb de kleur van meldingen en icon gekozen die zijn uitgekozen door de NS. De
 ### home page 
 <details>
 <summary>basis</summary>
+
+***
+De opzet van de home page is heel algemeen. Ik heb de banner in een article geschreven en daaronder staan 2 sections die de gebruiker meer informatie geven: 
+* kopje 1) goed om te weten
+* kopje 2) veelgestelde vragen
+
+<img width="405" alt="Scherm­afbeelding 2025-03-20 om 19 38 46" src="https://github.com/user-attachments/assets/83c89820-9d09-4b70-8369-c55ef243a8b7" />
+
 </details>
 
 <details>
