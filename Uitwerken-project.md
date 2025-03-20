@@ -129,6 +129,9 @@ De validatie vond ik het leukste van het hele project. Ik had van het begin al e
 
 <img width="552" alt="Scherm­afbeelding 2025-03-20 om 20 35 01" src="https://github.com/user-attachments/assets/6c903b14-eb8c-423f-a1df-6501ae51ec7f" />
 
+<img width="692" alt="Scherm­afbeelding 2025-03-20 om 20 41 40" src="https://github.com/user-attachments/assets/45aac5cb-a276-488d-8820-166fd8c255cc" />
+
+
 </details>
 
 <details>
@@ -148,6 +151,9 @@ Krijn had hier een workshop over gegeven. Ik heb het daarna toegevoegd aan mijn 
 
 <details>
 <summary>data opslaan</summary>
+
+***
+Dit heb ik uitgewerkt met localstorage. lees meer op bij localstorage.
 </details>
 
 <details>
