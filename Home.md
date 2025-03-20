@@ -1,3 +1,3 @@
 Browser Technology - Eindopdracht Kim van Zuilen
 
-<img width="1052" alt="Scherm­afbeelding 2025-03-12 om 15 07 36" src="https://github.com/user-attachments/assets/5f611e3f-e5c2-499e-9d1f-c3d0d2939668" />
+<img width="1300" alt="Scherm­afbeelding 2025-03-20 om 18 13 12" src="https://github.com/user-attachments/assets/c881ec7e-c0f3-406e-a312-4f58a4d97df3" />
