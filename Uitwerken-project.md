@@ -102,6 +102,14 @@ De styling heb ik na de basis opzet gaan opmaken. Ik vond dit super leuk om te d
 
 <details>
 <summary>display:none & block</summary>
+
+***
+Ik heb in het form alle fieldsets geschreven. In css zet ik ze uit. In js koppel ik ze aan de radio buttons, dat ze zichtbaar worden. Ik vond dit de makkelijkste manier om het overzichtelijk te houden voor mij als de gebruiker. Als de js niet werkt, kunnen de gebruikers zien waar ze verder moeten en wat ze moeten invullen. 
+
+<img width="689" alt="Scherm­afbeelding 2025-03-20 om 20 32 59" src="https://github.com/user-attachments/assets/c714f1c8-0eb5-4536-88c9-44e3f855ae43" />
+
+<img width="1088" alt="Scherm­afbeelding 2025-03-20 om 20 32 36" src="https://github.com/user-attachments/assets/a7062f75-cd22-4300-9850-6a20d5d3a635" />
+
 </details>
 
 <details>
