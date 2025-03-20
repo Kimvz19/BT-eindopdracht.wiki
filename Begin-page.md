@@ -19,6 +19,8 @@ En ik heb een kopje **Veelgestelde vragen** toegevoegd zodat dit de meeste vrage
 
 ***
 
+De index pagina is responsive! De tekst & kopjes is met clamp gesized dus de tekst schaalt mee met de grootte van het scherm. De index pagina werkt van min-width: 280px tot max-width: 2000px;
+
 <img width="510" alt="Scherm­afbeelding 2025-03-20 om 18 18 53" src="https://github.com/user-attachments/assets/53c35b92-50e4-4b9a-a94b-c4622568ccf1" />
 
 <img width="335" alt="Scherm­afbeelding 2025-03-20 om 18 19 22" src="https://github.com/user-attachments/assets/b52c47f3-c879-4b31-a35a-495755c9f4bd" />
